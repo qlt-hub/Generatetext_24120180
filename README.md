@@ -95,4 +95,4 @@ curl -X POST http://127.0.0.1:8000/predict \\
 
 ## Video Demo
 
-[Link video](https://...)
+[Link video](https://drive.google.com/file/d/1FoFtDiv87LR7UbnOcHbOlCC4CFC_Nkc5/view?usp=sharing)
